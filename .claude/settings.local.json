@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:36kr.com)",
+      "WebFetch(domain:www.theverge.com)",
+      "WebFetch(domain:techcrunch.com)",
+      "WebFetch(domain:sspai.com)",
+      "WebFetch(domain:www.wired.com)",
+      "Read(//Users/gongliang_zhang/Downloads/**)",
+      "Read(//Users/gongliang_zhang/Downloads/yiran's-party-parrot-card/**)",
+      "Bash(python3 -c \"import os; os.chdir\\(os.path.expanduser\\(\\\\\"~/Downloads/yiran's-party-parrot-card\\\\\"\\)\\); os.system\\('npm install'\\)\")",
+      "Bash(netlify --version)",
+      "Bash(python3 *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "王怡然生日贺卡",
+  "description": "王怡然的专属网页生日贺卡，包含魔性跳舞鹦鹉、动态闪烁背景和超好玩的多媒体互动！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
